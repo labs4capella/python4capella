@@ -6,7 +6,7 @@
   </prerequisites>
   <groupId>org.eclipse.python4capella</groupId>
   <artifactId>org.eclipse.python4capella.parent</artifactId>
-  <version>1.5.0-SNAPSHOT</version>
+  <version>1.5.1-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <modules>
@@ -295,7 +295,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-2026.12.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -322,7 +322,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-2026.9.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -349,7 +349,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-7.1.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -376,7 +376,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-7.0.1</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -403,7 +403,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-7.0.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -430,7 +430,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-6.1.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
@@ -457,7 +457,7 @@
                 <artifact>
                   <groupId>org.eclipse.python4capella</groupId>
                   <artifactId>capella-6.0.0</artifactId>
-                  <version>1.5.0-SNAPSHOT</version>
+                  <version>1.5.1-SNAPSHOT</version>
                 </artifact>
               </target>
             </configuration>
